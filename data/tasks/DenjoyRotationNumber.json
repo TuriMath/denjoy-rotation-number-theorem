@@ -1,0 +1,30 @@
+{
+  "slug": "DenjoyRotationNumber",
+  "issue": "TuriMath/denjoy-rotation-number-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, Denjoy's theorem on rotation number (Denjoy 1932); proof route Katok–Hasselblatt Thm 12.1.1",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 2},
+  "mathlib_lemmas": [
+    "CircleDeg1Lift.semiconj_of_bijective_of_translationNumber_eq",
+    "CircleDeg1Lift.tendsto_translation_number₀",
+    "CircleDeg1Lift.continuous_iff_surjective",
+    "AddCircle.denseRange_zsmul_coe_iff",
+    "denseRange_zsmul_iff_nsmul",
+    "AddCircle.isCoveringMap_coe",
+    "IsCoveringMap.existsUnique_continuousMap_lifts",
+    "eVariationOn.add_le_union",
+    "eVariationOn.union",
+    "eVariationOn.eVariationOn_Ico_eq_Icc_of_continuousWithinAt",
+    "eVariationOn.comp_eq_of_monotoneOn",
+    "exists_deriv_eq_slope",
+    "strictMono_of_deriv_pos",
+    "Monotone.continuous_of_denseRange",
+    "Finset.exists_ne_map_eq_of_card_lt_of_maps_to"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Split into Reduction (semiconjugacy injective without wandering intervals; conjugacy gives dense orbits and returning arcs), Variation (oscillation sums over intervals disjoint mod 1), DenjoyIneq (chain rule for F^q, |log (F^q)'(x) - log (F^q)'(y)| <= Var(F')/min F'), Combinatorics (closest returns q minimal with ||q theta|| < eps; pigeonhole for intervals disjoint mod 1) and Core. Core avoids integrals: by the mean value theorem on I and on F^{-q}I, |F^q I| * |F^{-q} I| >= e^{-V} |I|^2, so one of them has length >= e^{-V/2}|I| for every closest return; infinitely many such, pairwise disjoint mod 1, contradict pigeonhole. Disjointness of F^i([lo,hi]) for i<q is transferred from the rotation through Poincare's semiconjugacy (constant on the wandering interval). First attempt stalled on reconstructing the final contradiction; Hilbert's write-up on #4 (KH 12.1) unblocked it."
+}
