@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+a8c2d233589a4032a4d7fd211dcc3df42b9b1e8bdf16ec3b83c75d765117bb7d  Theorems/DenjoyRotationNumber/A.lean
+cf810270f89db3f74e7451a7008dd4abc50b4141db380778d1a97cb3ddfd2641  Theorems/DenjoyRotationNumber/B.lean
+5e59d58b0e0fb792628003553457e6267078c91a86ee091db4f14fac63f99e1e  Theorems/DenjoyRotationNumber/Equiv.lean
